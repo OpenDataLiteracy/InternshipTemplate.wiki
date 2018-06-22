@@ -21,3 +21,5 @@
 - Dates for future lunches / happy hours - what works best? 
 - Public presentations / End of Internship Event: Mid-August 
 - Join and attend Open Seattle - a civic tech meetup https://www.meetup.com/openseattle/
+
+5. Questions? 
